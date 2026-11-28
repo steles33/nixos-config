@@ -43,7 +43,7 @@
     targets = {
       plymouth = {
         enable = true;
-        logo = ../../NixOS.png;
+        logo = ../../assets/pictures/NixOS.png;
       };
       qt = {
         enable = true;
