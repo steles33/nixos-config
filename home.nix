@@ -14,6 +14,7 @@
       signal-desktop
       cryptomator
       vorta
+      borgbackup
       wl-clipboard
       grim
       slurp
