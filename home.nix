@@ -12,6 +12,8 @@
       firefox
       thunderbird
       signal-desktop
+      cryptomator
+      vorta
       wl-clipboard
       grim
       slurp
