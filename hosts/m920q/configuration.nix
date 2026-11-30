@@ -93,6 +93,7 @@
     systemPackages = with pkgs; [
       wget
       vim
+      python3
       htop
       btop
       tldr
