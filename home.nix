@@ -15,6 +15,8 @@
       cryptomator
       vorta
       borgbackup
+      freefilesync
+      meld
       wl-clipboard
       grim
       slurp
