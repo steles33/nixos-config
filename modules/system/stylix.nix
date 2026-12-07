@@ -52,9 +52,9 @@
     };
     icons = {
       enable = true;
-      package = pkgs.kdePackages.breeze-icons;
-      dark = "breeze-dark";
-      light = "breeze";
+      package = pkgs.gruvbox-plus-icons;
+      dark = "Gruvbox-Plus-Dark";
+      light = "Gruvbox-Plus-Light";
     };
     cursor = {
       package = pkgs.kdePackages.breeze;
