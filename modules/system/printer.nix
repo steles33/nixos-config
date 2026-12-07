@@ -9,7 +9,7 @@
       {
         name = "HP_Color_LaserJet_2600n";
         location = "Home";
-        deviceUri = "usb://HP/Color%20LaserJet%202600n";
+        deviceUri = "socket://192.168.178.41:9100";
         model = "HP-Color_LaserJet_2600n.ppd.gz";
         ppdOptions = {
           PageSize = "A4";
