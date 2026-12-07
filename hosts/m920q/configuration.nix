@@ -9,6 +9,7 @@
     ../../modules/system/hardware-tweaks.nix
     ../../modules/system/stylix.nix
     ../../modules/system/syncthing.nix
+    ../../modules/system/printer.nix
   ];
 
   boot = {
