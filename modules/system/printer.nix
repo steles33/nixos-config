@@ -17,5 +17,5 @@
   #    }
   #  ];
   #  ensureDefaultPrinter = "HP_Color_LaserJet_2600n";
-  };
+  #};
 }
