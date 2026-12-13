@@ -38,19 +38,29 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
-            users.steles33 = import ./home.nix;
             backupFileExtension = "backup";
+
             extraSpecialArgs = {
               calibrePlugins = calibre-plugins;
+            };
+
+            users.steles33 = {
+              imports = [
+                ./home.nix
+                inputs.look.homeModules.default
+              ];
+
+              programs.lookapp = {
+                enable = true;
+                package = null;
+                theme = "gruvbox";
+              };
             };
           };
         }
         inputs.look.nixosModules.default
         {
-          programs.lookapp = {
-            enable = true;
-            theme = "gruvbox";
-          };
+          programs.lookapp.enable = true;
         }
       ];
     };
