@@ -13,13 +13,14 @@
     config = rec {
       modifier = "Mod4";
       terminal = "foot";
-      menu = "fuzzel";
-      launcher = "lookapp";
+      # menu = "fuzzel";
+      menu = "lookapp";
+      # launcher = "lookapp";
       keybindings = {
         # Add or replace bindings
         "${modifier}+Return" = "exec ${terminal}";
         "${modifier}+d" = "exec ${menu}";
-        "${modifier}+Space" = "exec ${launcher}";
+        # "${modifier}+Space" = "exec ${launcher}";
         "${modifier}+Shift+d" = "exec xfce4-appfinder";
         "${modifier}+Shift+q" = "kill";
 
