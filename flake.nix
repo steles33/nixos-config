@@ -15,6 +15,8 @@
     };
 
     calibre-plugins.url = "github:nydragon/calibre-plugins";
+
+    look.url = "github:kunkka19xx/look";
   };
 
   outputs = {
@@ -36,12 +38,16 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
+            users.steles33 = import ./home.nix;
             backupFileExtension = "backup";
             extraSpecialArgs = {
               calibrePlugins = calibre-plugins;
             };
-            users.steles33 = import ./home.nix;
           };
+        }
+        inputs.look.nixosModules.default
+        {
+          programs.lookapp.enable = true;
         }
       ];
     };
