@@ -19,7 +19,14 @@
     look.url = "github:kunkka19xx/look";
   };
 
-  outputs = { self, nixpkgs, home-manager, stylix, calibre-plugins, ... }:@inputs: {
+  outputs = {
+    self,
+    nixpkgs,
+    home-manager,
+    stylix,
+    calibre-plugins,
+    ...
+  } @ inputs: {
     nixosConfigurations.m920q = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
 
