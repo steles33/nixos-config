@@ -47,7 +47,10 @@
         }
         inputs.look.nixosModules.default
         {
-          programs.lookapp.enable = true;
+          programs.lookapp = {
+            enable = true;
+            theme = "gruvbox";
+          };
         }
       ];
     };
