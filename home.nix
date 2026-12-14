@@ -33,7 +33,7 @@
   };
   home.activation.resetOkularUi = lib.hm.dag.entryAfter ["writeBoundary"] ''
     marker="${config.xdg.stateHome}/okular-ui-reset-v1"
-    ui_dir="${config.xdg.dataHome}/kxmlgui6/okular"
+    ui_dir="${config.xdg.dataHome}/kxmlgui5/okular"
 
     if [ ! -e "$marker" ]; then
       if [ -e "$ui_dir" ]; then
