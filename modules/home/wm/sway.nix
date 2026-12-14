@@ -6,7 +6,9 @@
   wayland.windowManager.sway = {
     enable = true;
     extraSessionCommands = ''
-      export QT_STYLE_OVERRIDE=kvantum
+      export QT_QPA_PLATFORMTHEME=kde
+      export QT_STYLE_OVERRIDE=breeze
+      # export QT_STYLE_OVERRIDE=kvantum
       export XDG_CONFIG_DIRS="$(systemctl --user show-environment | sed -n 's/^XDG_CONFIG_DIRS=//p')"
     '';
     wrapperFeatures.gtk = true;
