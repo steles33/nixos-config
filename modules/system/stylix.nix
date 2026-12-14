@@ -52,7 +52,15 @@
     };
     icons = {
       enable = true;
-      package = pkgs.gruvbox-plus-icons;
+      # package = pkgs.gruvbox-plus-icons;
+      package = pkgs.gruvbox-plus-icons.overrideAttrs (old: {
+        postInstall =
+          (old.postInstall or "")
+          + ''
+            sed -i 's/^Inherits=breeze-dark,hicolor$/Inherits=hicolor/' \
+              "$out/share/icons/Gruvbox-Plus-Dark/index.theme"
+          '';
+      });
       dark = "Gruvbox-Plus-Dark";
       light = "Gruvbox-Plus-Light";
     };

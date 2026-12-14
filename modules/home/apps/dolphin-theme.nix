@@ -33,7 +33,7 @@ in {
       Icons.Theme = "Gruvbox-Plus-Dark";
 
       "Colors:Window" = colorGroup "base00" "base01" "base05";
-      "Colors:View" = colorGroup "base00" "base01" "base05";
+      "Colors:View" = colorGroup "base00" "base00" "base05";
       "Colors:Button" = colorGroup "base01" "base02" "base05";
       "Colors:Tooltip" = colorGroup "base01" "base02" "base05";
       "Colors:Complementary" = colorGroup "base00" "base01" "base05";
