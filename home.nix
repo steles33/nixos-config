@@ -4,7 +4,7 @@
   ...
 }: {
   stylix.targets.rofi.enable = false;
-  stylix.targets.lookapp.enable = false;
+  # stylix.targets.lookapp.enable = false;
   home = {
     username = "steles33";
     homeDirectory = "/home/steles33";
