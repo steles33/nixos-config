@@ -54,7 +54,7 @@
                 enable = true;
                 package = null;
                 theme = "gruvbox";
-                settings.ui_font_size = 28;
+                settings.ui_font_size = 18;
               };
             };
           };
