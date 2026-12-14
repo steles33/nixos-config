@@ -7,18 +7,6 @@
   stylix.targets.rofi.enable = false;
   # stylix.targets.lookapp.enable = false;
   home = {
-    home.activation.resetOkularUi = lib.hm.dag.entryAfter ["writeBoundary"] ''
-      marker="${config.xdg.stateHome}/okular-ui-reset-v1"
-      ui_dir="${config.xdg.dataHome}/kxmlgui6/okular"
-
-      if [ ! -e "$marker" ]; then
-        if [ -e "$ui_dir" ]; then
-          mv "$ui_dir" "$ui_dir.backup-$(date +%Y%m%d%H%M%S)" || exit 1
-        fi
-        mkdir -p "$(dirname "$marker")"
-        touch "$marker"
-      fi
-    '';
     username = "steles33";
     homeDirectory = "/home/steles33";
     stateVersion = "26.05";
@@ -43,6 +31,18 @@
       # syncthing
     ];
   };
+  home.activation.resetOkularUi = lib.hm.dag.entryAfter ["writeBoundary"] ''
+    marker="${config.xdg.stateHome}/okular-ui-reset-v1"
+    ui_dir="${config.xdg.dataHome}/kxmlgui6/okular"
+
+    if [ ! -e "$marker" ]; then
+      if [ -e "$ui_dir" ]; then
+        mv "$ui_dir" "$ui_dir.backup-$(date +%Y%m%d%H%M%S)" || exit 1
+      fi
+      mkdir -p "$(dirname "$marker")"
+      touch "$marker"
+    fi
+  '';
 
   imports = [
     ./modules/home/wm/sway.nix
