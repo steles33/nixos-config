@@ -99,13 +99,13 @@
               diff --git a/src/kitemviews/kstandarditemlistview.cpp b/src/kitemviews/kstandarditemlistview.cpp
               --- a/src/kitemviews/kstandarditemlistview.cpp
               +++ b/src/kitemviews/kstandarditemlistview.cpp
-              @@ -19,7 +19,7 @@
-                   setAcceptDrops(true);
-                   setScrollOrientation(Qt::Vertical);
-                   setVisibleRoles({"text"});
-              -    setAlternateBackgrounds(true);
-              +    setAlternateBackgrounds(false);
-              }
+              @@ -1,5 +1,5 @@
+                  setAcceptDrops(true);
+                  setScrollOrientation(Qt::Vertical);
+                  setVisibleRoles({"text"});
+                  -    setAlternateBackgrounds(true);
+                  +    setAlternateBackgrounds(false);
+                   }
             '')
           ];
       });
