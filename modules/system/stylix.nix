@@ -14,9 +14,6 @@
     polarity = "dark";
     #base16Scheme = "${pkgs.base16-schemes}/share/themes/catppuccin-macchiato.yaml";
     base16Scheme = "${pkgs.base16-schemes}/share/themes/gruvbox-dark.yaml";
-    override = {
-      base01 = "#282828";
-    };
     #base16Scheme = "${pkgs.base16-schemes}/share/themes/tokio-night.yaml";
     #manual colors of catpuccin latte
     # base16Scheme = {
