@@ -45,8 +45,13 @@ in {
   qt = {
     enable = true;
     platformTheme.name = lib.mkForce "kde";
-    style.name = lib.mkForce "breeze";
-    kde.settings.kdeglobals = scheme;
+    style.name = lib.mkForce "kvantum";
+
+    kde.settings.kdeglobals = {
+      # Keep your existing color settings.
+      General.ColorScheme = "StylixDolphin";
+      KDE.widgetStyle = "kvantum";
+    };
   };
 
   xdg.dataFile."color-schemes/${schemeName}.colors".text =
