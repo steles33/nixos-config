@@ -28,7 +28,7 @@ in {
     style.name = lib.mkForce "breeze";
 
     kde.settings.kdeglobals = {
-      General.ColorScheme = "Stylix";
+      General.ColorScheme = lib.concatStrings (lib.filter lib.isString (builtins.split "[^a-zA-Z]" c.scheme));
       KDE.widgetStyle = "Breeze";
       Icons.Theme = "Gruvbox-Plus-Dark";
 
