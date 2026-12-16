@@ -30,7 +30,7 @@
       Name = schemeName;
     };
 
-    KDE.widgetStyle = "Breeze";
+    # KDE.widgetStyle = "Breeze";
     Icons.Theme = "Gruvbox-Plus-Dark";
 
     "Colors:Window" = colorGroup "base00" "base01" "base05";
