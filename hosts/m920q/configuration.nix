@@ -89,25 +89,18 @@
     dates = "weekly";
     options = "--delete-older-than 14d";
   };
+
   nixpkgs.overlays = [
     (final: prev: let
       dolphin = prev.kdePackages.dolphin.overrideAttrs (old: {
-        patches =
-          (old.patches or [])
-          ++ [
-            (prev.writeText "disable-dolphin-alternate-background.patch" ''
-              diff --git a/src/kitemviews/kstandarditemlistview.cpp b/src/kitemviews/kstandarditemlistview.cpp
-              --- a/src/kitemviews/kstandarditemlistview.cpp
-              +++ b/src/kitemviews/kstandarditemlistview.cpp
-              @@ -1,5 +1,5 @@
-                  setAcceptDrops(true);
-                  setScrollOrientation(Qt::Vertical);
-                  setVisibleRoles({"text"});
-                  -    setAlternateBackgrounds(true);
-                  +    setAlternateBackgrounds(false);
-                   }
-            '')
-          ];
+        postPatch =
+          (old.postPatch or "")
+          + ''
+            substituteInPlace src/kitemviews/kstandarditemlistview.cpp \
+              --replace-fail \
+                'setAlternateBackgrounds(true);' \
+                'setAlternateBackgrounds(false);'
+          '';
       });
     in {
       kdePackages =
@@ -117,6 +110,7 @@
         };
     })
   ];
+
   environment = {
     systemPackages = with pkgs; [
       wget
