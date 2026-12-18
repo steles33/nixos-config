@@ -47,6 +47,10 @@ in {
     platformTheme.name = lib.mkForce "kde";
     style.name = lib.mkForce "kvantum";
 
+    qt6ctSettings.Fonts.general =
+      lib.mkForce
+      ''"${config.stylix.fonts.sansSerif.name},${toString config.stylix.fonts.sizes.applications}"'';
+
     kde.settings.kdeglobals = {
       # Keep your existing color settings.
       General.ColorScheme = "StylixDolphin";
