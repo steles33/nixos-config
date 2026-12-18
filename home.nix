@@ -6,7 +6,6 @@
 }: {
   stylix.targets.rofi.enable = false;
   stylix.targets.kde.enable = true;
-  kde.settings.kdeglobals.Icons.Theme = "Gruvbox-Plus-Dark";
   # stylix.targets.lookapp.enable = false;
   # qt.platformTheme.name = lib.mkForce "kde";
   # qt.style.name = lib.mkForce "breeze";
@@ -46,6 +45,10 @@
       mkdir -p "$(dirname "$marker")"
       touch "$marker"
     fi
+  '';
+  xdg.configFile."kdeglobals".text = ''
+    [Icons]
+    Theme=Gruvbox-Plus-Dark
   '';
 
   imports = [
