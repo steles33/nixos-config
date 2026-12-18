@@ -8,6 +8,7 @@
     extraSessionCommands = ''
       export QT_QPA_PLATFORMTHEME=kde
       export QT_STYLE_OVERRIDE=kvantum
+      export XDG_CONFIG_DIRS="$(systemctl --user show-environment | sed -n 's/^XDG_CONFIG_DIRS=//p')"
     '';
     wrapperFeatures.gtk = true;
     config = rec {

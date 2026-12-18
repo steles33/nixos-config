@@ -149,9 +149,6 @@
       loupe
     ];
     etc."xdg/menus/applications.menu".source = "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
-    pathsToLink = [
-      "/share/color-schemes"
-    ];
   };
 
   fonts.packages = with pkgs; [nerd-fonts.symbols-only];
