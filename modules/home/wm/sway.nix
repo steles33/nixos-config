@@ -6,8 +6,8 @@
   wayland.windowManager.sway = {
     enable = true;
     extraSessionCommands = ''
-      export QT_QPA_PLATFORMTHEME=qt5ct
-      export QT_STYLE_OVERRIDE=kvantum
+      export QT_QPA_PLATFORMTHEME=kde
+      export QT_STYLE_OVERRIDE=breeze
     '';
     wrapperFeatures.gtk = true;
     config = rec {
