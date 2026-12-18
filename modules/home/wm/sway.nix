@@ -127,7 +127,7 @@
           always = true;
         }
         {
-          command = "dbus-update-activation-environment --systemd --all";
+          command = "dbus-update-activation-environment --systemd QT_QPA_PLATFORMTHEME QT_STYLE_OVERRIDE";
           always = true;
         }
       ];
