@@ -46,11 +46,7 @@
       touch "$marker"
     fi
   '';
-  xdg.configFile."kdeglobals".text = ''
-    [Icons]
-    Theme=Gruvbox-Plus-Dark
-  '';
-
+  qt.kde.settings.kdeglobals.Icons.Theme = "Gruvbox-Plus-Dark";
   imports = [
     ./modules/home/wm/sway.nix
     ./modules/home/wm/swaylock.nix
