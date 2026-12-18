@@ -5,6 +5,7 @@
   ...
 }: {
   stylix.targets.rofi.enable = false;
+  stylix.targets.kde.enable = true;
   # stylix.targets.lookapp.enable = false;
   home = {
     username = "steles33";
@@ -64,6 +65,6 @@
     ./modules/home/apps/mpd_ncmpcpp.nix
     ./modules/home/apps/btop.nix
     ./modules/home/apps/calibre.nix
-    ./modules/home/apps/dolphin-theme.nix
+    # ./modules/home/apps/dolphin-theme.nix
   ];
 }
