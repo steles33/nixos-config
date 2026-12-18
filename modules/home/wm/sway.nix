@@ -168,6 +168,7 @@
       gaps inner 3
       gaps outer 3
       smart_gaps on
+      setenv QT_QPA_PLATFORMTHEME qt6ct
     '';
   };
 }
