@@ -5,10 +5,10 @@
 }: {
   wayland.windowManager.sway = {
     enable = true;
-    # extraSessionCommands = ''
-    #   export QT_QPA_PLATFORMTHEME=qt6ct
-    #   export QT_STYLE_OVERRIDE=breeze
-    # '';
+    extraSessionCommands = ''
+      export QT_QPA_PLATFORMTHEME=qt5ct
+      export QT_STYLE_OVERRIDE=kvantum
+    '';
     wrapperFeatures.gtk = true;
     config = rec {
       modifier = "Mod4";
