@@ -37,8 +37,8 @@
   };
 in {
   home.packages = [
-    pkgs.qt6ct
-    pkgs.kdePackages.qtstyleplugin-kvantum
+    pkgs.qt6Packages.qt6ct
+    pkgs.qt6Packages.qtstyleplugin-kvantum
   ];
 
   qt = {
