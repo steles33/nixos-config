@@ -12,7 +12,7 @@
         kamadorueda.alejandra
       ];
       userSettings = {
-        "window.zoomLevel" = 1.5;
+        "window.zoomLevel" = 1.25;
         #  "workbench.colorTheme" = "Light 2026";
         #  "editor.fontSize" = 20;
         #  "editor.fontFamily" = "'JetBrainsMono Nerd Font', monospace";
