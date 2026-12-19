@@ -6,6 +6,7 @@
   wayland.windowManager.sway = {
     enable = true;
     extraSessionCommands = ''
+      . /etc/profiles/per-user/${config.home.username}/etc/profile.d/hm-session-vars.sh
       export QT_QPA_PLATFORMTHEME=qt6ct
       export QT_STYLE_OVERRIDE=kvantum
     '';
