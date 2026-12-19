@@ -43,7 +43,7 @@ in {
 
   qt = {
     enable = true;
-    platformTheme.name = lib.mkForce "qtct";
+    # platformTheme.name = lib.mkForce "qtct";
     style.name = lib.mkForce "kvantum";
     qt6ctSettings.Fonts.general =
       lib.mkForce
