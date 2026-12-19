@@ -98,6 +98,17 @@
         };
       };
     };
+    style = ''
+      #taskbar button {
+        border: none;
+        border-bottom: 3px solid transparent;
+      }
+
+      #taskbar button.active {
+        border: none;
+        border-bottom: 3px solid @base05;
+      }
+    '';
     #style = ''
     #* {
     #  font-family: Roboto, FontAwesome;
