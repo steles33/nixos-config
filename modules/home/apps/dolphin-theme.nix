@@ -56,7 +56,7 @@ in {
 
   xdg.configFile."Kvantum/kvantum.kvconfig".text = ''
     [General]
-    theme=KvFlatDark
+    theme=KvDark
   '';
 
   xdg.dataFile."color-schemes/${schemeName}.colors".text =
