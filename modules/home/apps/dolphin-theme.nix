@@ -38,19 +38,19 @@
 in {
   home.packages = [
     pkgs.qt6Packages.qt6ct
-    pkgs.qt6Packages.qtstyleplugin-kvantum
+    # pkgs.qt6Packages.qtstyleplugin-kvantum
   ];
 
   qt = {
     enable = true;
     # platformTheme.name = lib.mkForce "qtct";
-    style.name = lib.mkForce "kvantum";
+    style.name = lib.mkForce "breeze";
     qt6ctSettings.Fonts.general =
       lib.mkForce
       ''"${config.stylix.fonts.sansSerif.name},${toString config.stylix.fonts.sizes.applications}"'';
     kde.settings.kdeglobals = {
       General.ColorScheme = schemeName;
-      KDE.widgetStyle = "kvantum";
+      KDE.widgetStyle = "Breeze";
     };
   };
 
