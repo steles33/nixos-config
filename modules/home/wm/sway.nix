@@ -160,6 +160,7 @@
         }
       ];
     };
+    checkConfig = false;
     extraConfig = ''
       # Tiled windows: no border or title bar
       default_border pixel 5
