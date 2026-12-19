@@ -54,10 +54,10 @@ in {
     };
   };
 
-  xdg.configFile."Kvantum/kvantum.kvconfig".text = ''
-    [General]
-    theme=KvDark
-  '';
+  # xdg.configFile."Kvantum/kvantum.kvconfig".text = ''
+  #   [General]
+  #   theme=KvDark
+  # '';
 
   xdg.dataFile."color-schemes/${schemeName}.colors".text =
     lib.generators.toINI {} scheme;
