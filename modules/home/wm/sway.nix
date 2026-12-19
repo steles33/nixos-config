@@ -128,7 +128,7 @@
           always = true;
         }
         {
-          command = "dbus-update-activation-environment --systemd QT_QPA_PLATFORMTHEME QT_STYLE_OVERRIDE";
+          command = "dbus-update-activation-environment --systemd QT_QPA_PLATFORMTHEME QT_STYLE_OVERRIDE XDG_CONFIG_DIRS";
           always = true;
         }
       ];
