@@ -26,8 +26,8 @@
         "${modifier}+i" = "exec firefox";
         "${modifier}+u" = "exec thunderbird";
         "${modifier}+n" = "exec signal-desktop";
-        # "${modifier}+o" = "exec dolphin --split";
-        "${modifier}+o" = "exec thunar";
+        "${modifier}+o" = "exec dolphin --split";
+        # "${modifier}+o" = "exec thunar";
         "${modifier}+k" = "exec krusader --left ~ --right ~";
         "${modifier}+m" = "exec elisa";
         "${modifier}+c" = "exec codium";
