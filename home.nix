@@ -5,7 +5,7 @@
   ...
 }: {
   stylix.targets.rofi.enable = false;
-  stylix.targets.kde.enable = false;
+  stylix.targets.kde.enable = true;
   stylix.targets.qt.enable = false;
   # stylix.targets.lookapp.enable = false;
   # qt.platformTheme.name = lib.mkForce "kde";
