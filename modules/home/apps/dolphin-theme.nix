@@ -35,9 +35,70 @@
     "Colors:Header" = colorGroup "base01" "base02" "base05";
     "Colors:Selection" = colorGroup "base0D" "base0D" "base00";
   };
+
+  qt6ctPalette = let
+    bg = "#ff${c.base00}";
+    bgAlt = "#ff${c.base01}";
+    sel = "#ff${c.base02}";
+    fg = "#ff${c.base05}";
+    fgDim = "#ff${c.base04}";
+    link = "#ff${c.base0D}";
+    visited = "#ff${c.base0E}";
+    active = lib.concatStringsSep ", " [
+      fg
+      bgAlt
+      bg
+      bgAlt
+      bg
+      bg
+      fg
+      fg
+      fg
+      bg
+      bg
+      bg
+      sel
+      fg
+      link
+      visited
+      bg
+      bg
+      bgAlt
+      fg
+      fgDim
+    ];
+    disabled = lib.concatStringsSep ", " [
+      fgDim
+      bgAlt
+      bg
+      bgAlt
+      bg
+      bg
+      fgDim
+      fgDim
+      fgDim
+      bg
+      bg
+      bg
+      sel
+      fgDim
+      link
+      visited
+      bg
+      bg
+      bgAlt
+      fgDim
+      fgDim
+    ];
+  in ''
+    [ColorScheme]
+    active_colors=${active}
+    disabled_colors=${disabled}
+    inactive_colors=${active}
+  '';
 in {
   home.packages = [
-    pkgs.kdePackages.qt6ct # <-- CHANGE THIS (was pkgs.qt6Packages.qt6ct)
+    pkgs.kdePackages.qt6ct
   ];
 
   qt = {
@@ -45,9 +106,9 @@ in {
     style.name = lib.mkForce "breeze";
     qt6ctSettings = {
       Appearance = {
-        color_scheme_path = "${config.xdg.dataHome}/color-schemes/${schemeName}.colors"; # <-- ADD THIS
-        custom_palette = true; # <-- ADD THIS
-        style = "Breeze"; # <-- ADD THIS
+        color_scheme_path = "${config.xdg.configHome}/qt6ct/colors/stylix-dolphin.conf";
+        custom_palette = true;
+        style = "Breeze";
       };
       Fonts.general =
         lib.mkForce
@@ -59,10 +120,7 @@ in {
     };
   };
 
-  # xdg.configFile."Kvantum/kvantum.kvconfig".text = ''
-  #   [General]
-  #   theme=KvDark
-  # '';
+  xdg.configFile."qt6ct/colors/stylix-dolphin.conf".text = qt6ctPalette;
 
   xdg.dataFile."color-schemes/${schemeName}.colors".text =
     lib.generators.toINI {} scheme;
