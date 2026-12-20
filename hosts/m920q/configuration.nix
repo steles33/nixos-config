@@ -112,6 +112,7 @@
   ];
 
   environment = {
+    sessionVariables.GVFS_DISABLE_FUSE = "1";
     systemPackages = with pkgs; [
       wget
       vim
