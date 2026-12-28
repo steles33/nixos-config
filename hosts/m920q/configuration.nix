@@ -119,7 +119,7 @@
       python3
       htop
       btop
-      neofetch
+      # neofetch
       tldr
       tree
       usbutils
