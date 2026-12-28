@@ -149,6 +149,7 @@
       alejandra
       pdfarranger
       loupe
+      samba
     ];
     etc."xdg/menus/applications.menu".source = "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
     pathsToLink = [
@@ -179,6 +180,7 @@
       alsa.support32Bit = true;
       pulse.enable = true;
     };
+    avahi.enable = true;
   };
 
   hardware = {
