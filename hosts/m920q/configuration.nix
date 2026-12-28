@@ -137,6 +137,7 @@
       kdePackages.breeze-icons
       kdePackages.breeze-gtk
       kdePackages.dolphin
+      kdePackages.kio-extras
       kdePackages.dolphin-plugins
       thunar
       thunar-volman
