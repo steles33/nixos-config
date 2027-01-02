@@ -116,7 +116,7 @@
     systemPackages = with pkgs; [
       wget
       vim
-      # python3
+      python3
       htop
       btop
       # neofetch
