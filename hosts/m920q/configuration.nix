@@ -116,10 +116,9 @@
     systemPackages = with pkgs; [
       wget
       vim
-      python3
+      # python3 # switched off due to dependany failed
       htop
       btop
-      # neofetch
       tldr
       tree
       usbutils
